@@ -1,28 +1,23 @@
-# Portfolio roadmap
+# Portfolio maintenance
 
-## Starter completed
-- Responsive homepage and three project outline pages
-- Shared styling and accessible navigation
-- Reusable case-study template and profile README draft
-- Clear separation of experience, proposed designs and future demonstrations
+## Included
+- Responsive homepage, About section and verified LinkedIn contact
+- Three complete case studies, with professional experience separated from design and synthetic demonstrations
+- Runnable Python examples and 12 behavior checks
+- Local link validation, accessible navigation and reduced-motion support
+- Original SQL practice preserved
 
-## Next publishing pass
-- Confirm personal GitHub username and repository destination
-- Confirm repository visibility before publishing
-- Add verified professional contact links supplied by Quanesia
-- Review education wording and professional biography
-- Choose a license intentionally
-- Enable GitHub Pages only after reviewing public content
+## Future improvements
+- Expand the synthetic reporting example into a downloadable Power BI demonstration
+- Extend lifecycle fixtures to multiple incidents and simultaneous events
+- Add a mock paginated application connector with explicit coverage manifests
+- Add verified professional outcomes only when attribution and evidence are available
+- Add a professional photo or downloadable resume if desired
+- Consider a custom domain and deliberate license selection
 
-## Build project evidence
-- ITSM reporting: independently author a small synthetic dataset, metric dictionary and demonstration report
-- Lifecycle pipeline: add a synthetic event fixture, transformation and validation checks
-- Access review: add a mock connector contract, synthetic users/roles and a review workflow demonstration
-- Add diagrams, screenshots and results only from the public demonstrations
-- Expand each outline using CASE_STUDY_TEMPLATE.md
-
-## Quality checks
-- Check keyboard focus, contrast and mobile layout
-- Check every relative link
-- Check no employer data, access evidence, credentials or private URLs were included
-- Verify status labels and claims match the actual repository contents
+## Before each publication
+- Run the Python checks and the site-link checker
+- Check desktop and mobile layout and keyboard focus
+- Verify personal contact links
+- Keep credentials, employer data, tenant IDs, user lists and internal screenshots out of the repository
+- Confirm the latest public deployment succeeded

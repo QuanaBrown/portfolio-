@@ -1,22 +1,20 @@
-# Hi, I'm Quanesia Brown
+# Hi, I’m Quanesia Brown
 
-IT systems analyst focused on business systems, data engineering and workflow automation.
+IT systems analyst connecting business questions with data engineering, reporting and practical automation.
 
-I translate operational questions into practical reporting, reliable data flows and documented processes.
-
-## Areas of focus
+## What I work on
+- Business requirements and systems analysis
 - Microsoft Fabric, Power BI and semantic modeling
 - Python, SQL and data validation
-- Business requirements and service management
 - Identity governance and automation design
 
-## Portfolio projects
-- IT service management reporting — case-study outline
-- Incident lifecycle pipeline — case-study outline
-- Quarterly access-review automation — design outline
+## Explore my work
+- [IT service management reporting](../projects/itsm-reporting.html)
+- [Incident lifecycle pipeline](../projects/lifecycle-pipeline.html)
+- [Access-review automation](../projects/access-review.html)
 
 MBA in IT Management, Western Governors University. BA in Management Information Systems, Texas Southern University.
 
-Portfolio link: add after hosting is configured.
+[Connect on LinkedIn](https://www.linkedin.com/in/expressyourbestself/)
 
-<!-- To use this as your profile README, create or update the repository whose name matches your GitHub username. Do not overwrite an existing profile README without reviewing it. -->
+This file is an optional profile-README template. Before copying to a username-matching repository, replace the relative links with the published website URLs.

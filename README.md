@@ -1,39 +1,41 @@
-# Quanesia Brown — Portfolio
+# Quanesia Brown — Systems, Data & Automation
 
-A professional portfolio for systems analysis, data engineering and workflow automation. Built with semantic HTML and CSS, with no build step or external dependencies.
+A professional portfolio connecting business systems analysis with data engineering, operational reporting and workflow automation.
 
-GitHub: [QuanaBrown](https://github.com/QuanaBrown)
+[Connect on LinkedIn](https://www.linkedin.com/in/expressyourbestself/) · [GitHub profile](https://github.com/QuanaBrown)
 
-## Start here
+## Portfolio
 
-- `index.html` — portfolio homepage
-- `projects/itsm-reporting.html` — IT service management reporting case-study outline
-- `projects/access-review.html` — access-review automation design case-study outline
-- `projects/lifecycle-pipeline.html` — incident lifecycle pipeline case-study outline
-- `docs/ROADMAP.md` — next steps and publication checklist
-- `docs/CASE_STUDY_TEMPLATE.md` — reusable project narrative
-- `docs/GITHUB_PROFILE_README.md` — optional profile README starter
+- `index.html`: homepage, approach, education, credentials and recruiter contact
+- `projects/itsm-reporting.html`: time-context design for operational reporting
+- `projects/access-review.html`: evidence collection and owner-led access review
+- `projects/lifecycle-pipeline.html`: deduplication, state continuity and publication checks
 
-## Preview locally
+The reporting and lifecycle case studies describe professional experience at a generalized level. The access-review case study describes an engineering design. The included runnable examples are independently authored, simplified demonstrations using synthetic data. They are not copies of employer implementations.
 
-Open `index.html` in a browser, or run `python -m http.server 8000` in this folder and visit `http://localhost:8000`.
+## Run the evidence
 
-## Publish later
+Python 3.10 or newer; no third-party packages required:
 
-This starter does not enable hosting automatically. After reviewing all content, configure GitHub Pages for the selected repository and branch using GitHub's current settings. Relative links allow the site to work at either a user-site root or a project-site path.
+```sh
+python -m unittest discover -s examples -v
+python scripts/check_site.py
+```
 
-## Content status
+Twelve behavior checks cover distinct reporting date lenses, unknown access activity, duplicate identities, event ordering, conflicting events and incomplete lifecycle histories.
 
-Case studies are initial outlines. They describe professional experience and proposed approaches without claiming this repository contains the original implementation. The access-review automation is a design, not a claim of deployed automation. Runnable examples and diagrams will be added using independently authored code and synthetic data.
+## Preview
 
-## Confidentiality
+Open `index.html` directly, or run `python -m http.server 8000` from the repository root. The site uses plain HTML and CSS and has no build dependency, analytics, cookies or external font requests.
 
-Keep employer source code, internal URLs, tenant IDs, ticket details, user-access evidence, credentials and screenshots out of this repository. Publish only independently authored or authorized material. No employer affiliation or endorsement is implied.
+## Publish
 
-## License
+In GitHub repository Settings → Pages, select Deploy from a branch, `main`, and `/ (root)`, then Save. `.nojekyll` allows the static files to be served directly. Verify the deployed URL in Pages settings rather than assuming the first build succeeded.
 
-No open-source license is granted at this stage. Choose a license intentionally before inviting reuse of the code or content.
+## Preserved SQL practice
 
-## Existing SQL practice
+The original README SQL is retained without modification in [examples/oracle-practice-original.sql](examples/oracle-practice-original.sql). It is existing practice material and is not part of the validated Python demonstration. Existing `myfile` and Git history are preserved.
 
-Your original README SQL has been preserved without changes in [examples/oracle-practice-original.sql](examples/oracle-practice-original.sql). It is an existing practice script and has not been validated as a runnable demonstration in this change. The existing `myfile` and Git history are preserved.
+## Maintain the portfolio
+
+Use [the case-study template](docs/CASE_STUDY_TEMPLATE.md) for future projects and [the roadmap](docs/ROADMAP.md) for ongoing improvements. No open-source license is granted at this stage.
